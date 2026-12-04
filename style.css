@@ -362,6 +362,7 @@ footer {
   border-radius: 7px;
   margin-bottom: 24px;
   border: 1px solid var(--border);
+  width: 100%;
 }
 
 @media (max-width: 650px) {
