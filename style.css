@@ -272,3 +272,93 @@ footer {
     padding-bottom: 60px;
   }
 }
+
+
+/* About */
+
+.about-content {
+  max-width: 750px;
+}
+
+.about-content p {
+  margin-bottom: 18px;
+  line-height: 1.9;
+}
+
+/* Experience */
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-top: 35px;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 25px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border);
+}
+
+.experience-date {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.experience-info h3,
+.education-card h3 {
+  font: 600 21px 'Space Grotesk', sans-serif;
+  margin-bottom: 5px;
+}
+
+.experience-info h4 {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.experience-info p {
+  margin-bottom: 18px;
+}
+
+/* Education */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.education-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.education-card p {
+  font-size: 14px;
+}
+
+.education-card span {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
