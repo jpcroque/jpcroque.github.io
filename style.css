@@ -470,6 +470,25 @@ footer {
   font-size: 13px;
 }
 
+
+.store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: gap .3s ease;
+}
+
+.store-link:hover {
+  gap: 11px;
+  text-decoration: underline;
+}
+
+
 @media (max-width: 700px) {
   .projects-grid {
     grid-template-columns: 1fr;
