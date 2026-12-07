@@ -468,6 +468,7 @@ footer {
 .project-content span {
   color: var(--text-secondary);
   font-size: 13px;
+  display: block;
 }
 
 
@@ -481,6 +482,7 @@ footer {
   font-weight: 600;
   text-decoration: none;
   transition: gap .3s ease;
+  padding: 10px 0;
 }
 
 .store-link:hover {
